@@ -1,0 +1,19 @@
+[package]
+name = "starklaunch_contracts"
+version = "0.1.0"
+edition = "2024_07"
+
+[dependencies]
+starknet = ">=2.19.6"
+openzeppelin_token = "4.0.1"
+
+[dev-dependencies]
+cairo_test = "2.22.0"
+snforge_std = "0.65.0"
+
+[[target.starknet-contract]]
+sierra = true
+casm = true
+
+[scripts]
+test = "snforge test"
